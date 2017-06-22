@@ -5,7 +5,14 @@ Course Wiki
   If you can do the [following exercises]() then you do not need to come to this part of the course
 
   Exercises  
-  * placeholder  
+  * Remove LaTeX compilation by-products (i.e. files ending in _.log_
+    and _.aux_) in a directory hierarchy which is 10 levels deep (hint:
+    _find_).
+  * List all executable files in the current directory, including "hidden" ones.
+  * List of directories in the current directory.
+  * Write a shell script which outputs "_filename_ is older" if
+    _filename_ is older than your _~/.bashrc_ and "_filename_ is newer"
+    it it is not older.
    
   Files
   * placeholder  
