@@ -2,7 +2,7 @@
 Course Wiki
 
 ## **DAY 1**  [Shell and Terminal (optional/preliminary)](https://github.com/eml11/topics-python-in-research/blob/master/shell.org)
-  If you can do the [following exercises]() then you do not need to come to this part of the course
+  If you can do the [following exercises](https://github.com/eml11/topics-python-in-research/wiki/Shell-Requirements) then you do not need to come to this part of the course
 
   Exercises  
   * Remove LaTeX compilation by-products (i.e. files ending in _.log_
