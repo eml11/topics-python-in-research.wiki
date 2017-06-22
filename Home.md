@@ -1,7 +1,7 @@
 # Topics In Python Reseach
 Course Wiki
 
-## **DAY 1**  [Shell and Terminal (optional/preliminary)](topics-python-in-research/shell.org)
+## **DAY 1**  [Shell and Terminal (optional/preliminary)](https://github.com/eml11/topics-python-in-research/blob/master/shell.org)
 ## **DAY 2**  Python Language (optional/preliminary)
 ## **DAY 3**  
   **Morning** I/O  
