@@ -5,7 +5,7 @@ Course Wiki
 ## **DAY 2**  [Python Language (optional/preliminary)](https://github.com/eml11/topics-python-in-research/blob/master/python.org)
 ## **DAY 3**  
   **Morning** [I/O](https://github.com/eml11/topics-python-in-research/blob/master/io.org)  
-  ### Exercises 
+  * Exercises 
   **Afternoon** [Data Visualisation](https://github.com/eml11/topics-python-in-research/blob/master/visualisation.org)
 ## **DAY 4**  
   **Morning** [Principal Component Analysis, Fast Fourier Transforms, Convolution](https://github.com/eml11/topics-python-in-research/blob/master/mcmc_and_stats.pdf)  
