@@ -31,14 +31,18 @@ Course Wiki
 ## **DAY 3**  
   **Morning** [I/O](https://github.com/eml11/topics-python-in-research/blob/master/io.org)  
   Exercises  
-  * placeholder   
+  * Save and load a 100x100x100 numpy array: 
+    1. On your own
+    2. numpy functions
+    3. h5py  
 
   Files
   * placeholder  
  
   **Afternoon** [Data Visualisation](https://github.com/eml11/topics-python-in-research/blob/master/visualisation.org)  
   Exercises  
-  * placeholder   
+  * Save a datacube to a HDF5 file which can be read in by Paraview
+  * Animate Conway's Game of Life  
 
   Files
   * placeholder  
@@ -46,7 +50,9 @@ Course Wiki
 ## **DAY 4**  
   **Morning** [Principal Component Analysis, Fast Fourier Transforms, Convolution](https://github.com/eml11/topics-python-in-research/blob/master/mcmc_and_stats.pdf)  
   Exercises  
-  * placeholder   
+  * Look at Scipy.Stats and write a hypothesis test if this is relevant to your project  
+  * Use data_generator.py in [sample-answers](https://github.com/eml11/topics-python-in-research/tree/master/sample-answers) to generate sample data and preform Principal Component Analysis on this.
+  * Use convolution with a window function to improve the algorithm to calculate Conway's Game of Life.
 
   Files
   * placeholder  
@@ -66,7 +72,7 @@ Course Wiki
   Files
   * placeholder  
  
-  **Afternoon** [Integration, ODEs, PDEs](https://github.com/eml11/topics-python-in-research/blob/master/ode_pde.ipynb)
+  **Afternoon** [Integration, ODEs, PDEs](https://github.com/eml11/topics-python-in-research/blob/master/ode_pde.ipynb)  
   Exercises  
   * placeholder   
 
