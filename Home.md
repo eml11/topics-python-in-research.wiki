@@ -18,7 +18,7 @@ Course Wiki
   * placeholder  
 
 ## **DAY 2**  [Python Language (optional/preliminary)](https://github.com/eml11/topics-python-in-research/blob/master/python.org)
-  If you can do the [following exercises](https://github.com/eml11/topics-python-in-research/wiki/Python-Requirements then you do not need to come to this part of the course
+  If you can do the [following exercises](https://github.com/eml11/topics-python-in-research/wiki/Python-Requirements) then you do not need to come to this part of the course
 
   Exercises  
   * placeholder   
