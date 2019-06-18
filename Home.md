@@ -32,7 +32,6 @@ Course Wiki
     1. On your own
     2. numpy functions
     3. h5py  
-  * Save a datacube to a HDF5 file, with numpy and as a csv file
   * Animate Conway's Game of Life 
  
   **Afternoon** [Principal Component Analysis, Fast Fourier Transforms, Convolution](https://github.com/eml11/topics-python-in-research/blob/master/mcmc_and_stats.pdf)  
